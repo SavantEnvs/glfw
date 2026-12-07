@@ -1,0 +1,1 @@
+03000000de280000ff11000001000000,Steam,a:b0,+leftx:-a0,-lefty:+a1~,dpup:h0.1,platform:Linux,

@@ -1,0 +1,10 @@
+project: savantenvs/glfw
+target: fuzz_api_null
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_api_null/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_api_null
+    libfuzzer: true
+    timeout: 2

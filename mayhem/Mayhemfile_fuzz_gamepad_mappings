@@ -1,0 +1,10 @@
+project: savantenvs/glfw
+target: fuzz_gamepad_mappings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gamepad_mappings/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_gamepad_mappings
+    libfuzzer: true
+    timeout: 2
